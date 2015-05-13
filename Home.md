@@ -1,11 +1,14 @@
-# Welcome to the Housing Survey wiki!
-
 ## About American Housing Survey (AHS)
 
 is a statistical survey funded by the United States Department of Housing and Urban Development (HUD) and conducted by the U.S. Census Bureau. It is the largest regular national housing sample survey in the United States and contains information on the number and characteristics of U.S. housing units as well as the households that occupy those units.
 
 [Read more](http://en.wikipedia.org/wiki/American_Housing_Survey)
 
+## About data sources
+
+Current project use National data to populating database. All data files downloaded directly from [AHS](http://www.census.gov/programs-surveys/ahs.html) resource.
+
+## Two types of documentation
 Here you can find a brief description for developer, who going to be involved in this project and for user, who going to use results of this project.
 
 * [Developer documentation](https://github.com/kiote/housing_survey/wiki/Developer-documentation)
