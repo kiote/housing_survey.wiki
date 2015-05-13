@@ -12,6 +12,9 @@ To create MySQL database, with all data loaded from AHS source files. With corre
 
 Current project use National data to populating database. All data files downloaded directly from [AHS](http://www.census.gov/programs-surveys/ahs.html) resource.
 
+To get the difference between National and Metropolitan data read [metodology](http://www.census.gov/programs-surveys/ahs/about/methodology.html), or this short quote:
+> The national cases were used for regional- and national-level estimates, while the metropolitan cases were used for specific-area estimates.
+
 ## Two types of documentation
 Here you can find a brief description for developer, who going to be involved in this project and for user, who going to use results of this project.
 
