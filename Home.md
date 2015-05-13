@@ -17,3 +17,7 @@ Here you can find a brief description for developer, who going to be involved in
 
 * [Developer documentation](https://github.com/kiote/housing_survey/wiki/Developer-documentation)
 * [User documentation](https://github.com/kiote/housing_survey/wiki/User-documentation)
+
+## Development progress
+
+You can follow development progress by reading [this files](https://github.com/kiote/housing_survey/tree/master/changes)
