@@ -6,11 +6,31 @@ This project has VM in purpose to be ran easily in any environment. You can find
 
 This project has structure of usual Django app. Django 1.7 and Python 2.7 used. Django admin interface can be used to check import results. Django migrations widely used to change database structure (as it's impossible to have perfect one with one try).
 
-In case you are going to run through all import data process manually:
+# Installation process
+
+## Requirements
+
+- Git
+- Python - should be in your system already
+- [Ansible](http://docs.ansible.com/intro_installation.html)
+- [Vagrant](http://www.vagrantup.com/downloads.html)
+- [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
+## Project directory
+
+Create Project dir anywhere you prefer:
+
+    mkdir ahs
+
+## Clone projects
+
+    cd ahs
+    git clone git@github.com:kiote/housing_survey.git
+    git clone git@github.com:kiote/ansible-django-stack.git
 
 # Import data
 
-Since github can't store big files, you should run downloader (under vagrant shell):
+Since github can't store big files, you should run downloader (under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first):
  
  ```
  cd /webapps/housing_survey
