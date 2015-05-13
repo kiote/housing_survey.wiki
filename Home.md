@@ -4,6 +4,10 @@ is a statistical survey funded by the United States Department of Housing and Ur
 
 [Read more](http://en.wikipedia.org/wiki/American_Housing_Survey)
 
+## Project Aim
+
+To create MySQL database, with all data loaded from AHS source files. With corresponding indexes, so all AHS data can be easily accessible. 
+
 ## About data sources
 
 Current project use National data to populating database. All data files downloaded directly from [AHS](http://www.census.gov/programs-surveys/ahs.html) resource.
