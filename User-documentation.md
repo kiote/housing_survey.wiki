@@ -4,3 +4,9 @@ for more detailed information see [2013](https://github.com/kiote/housing_survey
 
 # [Installation process](https://github.com/kiote/housing_survey/wiki/Installation-process)
 
+# Run MySQL inside of VM
+
+```
+mysql -uahs -p12345
+```
+
