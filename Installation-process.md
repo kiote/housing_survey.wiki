@@ -1,5 +1,3 @@
-# Installation process
-
 ## Requirements
 
 - Git
