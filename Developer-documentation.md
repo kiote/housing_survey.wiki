@@ -6,7 +6,7 @@ This project has VM in purpose to be ran easily in any environment. You can find
 
 This project has structure of usual Django app. Django 1.7 and Python 2.7 used. Django admin interface can be used to check import results. Django migrations widely used to change database structure (as it's impossible to have perfect one with one try).
 
-# [Installation](installation)
+# [Installation](https://github.com/kiote/housing_survey/wiki/Installation-process)
 
 # Project Structure
 
