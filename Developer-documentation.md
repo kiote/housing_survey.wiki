@@ -28,6 +28,11 @@ Create Project dir anywhere you prefer:
     git clone git@github.com:kiote/housing_survey.git
     git clone git@github.com:kiote/ansible-django-stack.git
 
+## Run VM
+
+    cd ansible-django-stack
+    vagrant up
+
 # Import data
 
 Since github can't store big files, you should run downloader (under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first):
