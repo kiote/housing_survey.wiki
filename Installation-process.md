@@ -1,4 +1,4 @@
-# Installation
+# Installation process
 
 ## Requirements
 
@@ -8,38 +8,47 @@
 - [Vagrant](http://www.vagrantup.com/downloads.html)
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
-## Init script
+## Project directory
 
-First of all please create project's working dir (any name you wish). For example:
+Create Project dir anywhere you prefer:
 
-```
-mkdir ahsdata
-```
+    mkdir ahsdata
 
-Then, change your current dir to just created:
+## Clone projects
 
-```
-cd ahsdata
-```
+    cd ahsdata
+    git clone git@github.com:kiote/housing_survey.git
+    git clone git@github.com:kiote/ansible-django-stack.git
 
-Finally, run 
+## Run VM
 
-```
-(curl -s https://raw.githubusercontent.com/kiote/housing_survey/master/bin/init_machine) | python
-```
+    cd ansible-django-stack
+    vagrant up
 
-this script will download all environment and will try to run VM. This could take some time, 
-since this script is trying to download packaged VM, which is about 1Gb.
+### Troubleshooting
 
-After it finished you should be able to ssh into VM:
+If you have this VM initialized previously, you could get this error:
 
-```
-cd ansible-django-stack
-vagrant ssh
-```
+    Stderr: VBoxManage: error: Could not rename the directory '/Users/{your_user_name}/VirtualBox VMs/ansible-django-stack_default_1431593470357_41449' to '/Users/{your_user_name}/VirtualBox VMs/HousingSurvey' to save the settings file (VERR_ALREADY_EXISTS) 
 
-Now you can do whatever you want with mysql:
+Then you simply should remove previous folder with:
 
-```
-mysql -uahs -p12345
-```
+    rm -rf /Users/{your_user_name}/VirtualBox\ VMs/HousingSurvey
+
+And run
+
+    vagrant up
+
+again
+
+# Import data
+
+Since github can't store big files, you should run downloader (under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first):
+ 
+ ```
+ cd /webapps/housing_survey
+ source bin/activate
+ cd housing-survey
+ python manage.py shell < bin/import.py
+ ```
+
