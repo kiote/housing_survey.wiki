@@ -43,6 +43,12 @@ Then you simply should remove previous folder with:
 
     rm -rf /Users/{your_user_name}/VirtualBox\ VMs/HousingSurvey
 
+And run
+
+    vagrant up
+
+again
+
 # Import data
 
 Since github can't store big files, you should run downloader (under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first):
