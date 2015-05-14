@@ -20,11 +20,11 @@ This project has structure of usual Django app. Django 1.7 and Python 2.7 used. 
 
 Create Project dir anywhere you prefer:
 
-    mkdir ahs
+    mkdir ahsdata
 
 ## Clone projects
 
-    cd ahs
+    cd ahsdata
     git clone git@github.com:kiote/housing_survey.git
     git clone git@github.com:kiote/ansible-django-stack.git
 
