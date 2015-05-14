@@ -41,4 +41,6 @@ And run
 
 again
 
-After installation: see [import data](import data)
+## Populate database with data
+
+See [import data](import data)
