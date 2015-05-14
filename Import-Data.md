@@ -1,9 +1,10 @@
 All commands are running under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first.
 
 ## Activate Python environment
-   cd /webapps/housing_survey
-   source bin/activate
-   cd housing-survey
+   
+    cd /webapps/housing_survey
+    source bin/activate
+    cd housing-survey
 
 
 ## Download csv files
