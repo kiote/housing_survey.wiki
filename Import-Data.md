@@ -18,3 +18,5 @@ Since github can't store big files, you should run downloader:
 ## Save csv to MySQL
 
     python manage.py shell < bin/load_data.py
+
+Both download and save processes could be pretty long, but as a result you should get ready-to-work-with MySQL database
