@@ -40,7 +40,7 @@ Default login to admin interface is ```admin``` with password ```pass```
 
 #### Non-git files (/data/non-git)
 
-Original data files, see [Import data](https://github.com/kiote/housing_survey#import-data) section
+Original data files, see [Import data](https://github.com/kiote/housing_survey/wiki/Import-Data#download-csv-files) section
 
 #### Sample files (/data/sample)
 
