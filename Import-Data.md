@@ -20,3 +20,13 @@ Since github can't store big files, you should run downloader:
     python manage.py shell < bin/load_data.py
 
 Both download and save processes could be pretty long, but as a result you should get ready-to-work-with MySQL database
+
+## Connect to MySQL
+
+    mysql -uahs -p
+
+Inside of mysql session:
+
+    use housing_survey;
+
+And perform any query you need.
