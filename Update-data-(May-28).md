@@ -1,4 +1,4 @@
-## Update application code:
+### Update application code
 
 Go to project directory created on [installation](https://github.com/kiote/housing_survey/wiki/Installation-process) step. Let's say it's ahsdata directory (all commands runs from your host machine):
 
@@ -6,7 +6,7 @@ Go to project directory created on [installation](https://github.com/kiote/housi
     cd housing_survey
     git pull
 
-## Run migrations
+### Run migrations
 
 All further commands are running under vagrant shell, so you need to vagrant ssh from ansible-django-stack dir first. After follow the same instructions as [here](https://github.com/kiote/housing_survey/wiki/import%20data#activate-python-environment) to activate Python environment.
 
@@ -18,6 +18,6 @@ Apply migrations:
 
     python manage.py migrate
 
-## Run data import again:
+### Run data import again:
 
     python manage.py shell < bin/load_data.py
