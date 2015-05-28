@@ -18,6 +18,6 @@ Apply migrations:
 
     python manage.py migrate
 
-### Run data import again:
+### Run data import again
 
     python manage.py shell < bin/load_data.py
