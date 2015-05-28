@@ -25,6 +25,8 @@ Both download and save processes could be pretty long, but as a result you shoul
 
     mysql -uahs -p
 
+User 12345 password.
+
 Inside of mysql session:
 
     use housing_survey;
