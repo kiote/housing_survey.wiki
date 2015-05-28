@@ -23,9 +23,7 @@ Both download and save processes could be pretty long, but as a result you shoul
 
 ## Connect to MySQL
 
-    mysql -uahs -p
-
-User 12345 password.
+    mysql -uahs -p12345
 
 Inside of mysql session:
 
