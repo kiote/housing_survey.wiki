@@ -53,8 +53,7 @@ contains small part of original AHS data, for unit-tests.
 ### Datatype files (/datatype)
 
 This directory contains data-saving logic for each model. 
-Every class here has AbstractDatatype as a parent. 
+There are two main classes here:
 
-Abstract datatype class responsible to all csv-related operations:
-- reading csv files and setting type of column, depending of data inside of this column;
-- reading csv files and save it to model's fields.
+1) AbstractDatatype, who reads csv files and setting type of column, depending of data inside of this column;
+2) DataSaver, who reads csv files and save it to model's fields.
