@@ -56,4 +56,5 @@ This directory contains data-saving logic for each model.
 There are two main classes here:
 
 1) AbstractDatatype, who reads csv files and setting type of column, depending of data inside of this column;
+
 2) DataSaver, who reads csv files and save it to model's fields.
