@@ -18,19 +18,13 @@ There are several files, which helps this app to work:
 
 #### File with columns and datatypes (/data/columns)
 
-Contains auto-generated files for each table, this files should not be manually edited.
-
-```
-data/columns/newhouse.csv
-```
-
 This file describes all columns and corresponding datatypes for those columns to generate Newhouse model.
 
 ```
 data/columns/generated/newhouse.gen
 ```
 
-generated (data fields with python-like syntax).
+generated data fields with python-like syntax.
 This generated data then being copied and pasted to Newhouse model.
 
 #### Initial data files (/data/initial)
@@ -58,3 +52,9 @@ There are two main classes here:
 1) AbstractDatatype, who reads csv files and setting type of column, depending of data inside of this column;
 
 2) DataSaver, who reads csv files and save it to model's fields.
+
+# Project dataflow
+
+1. Original data files downloaded from [AHS](http://www.census.gov/programs-surveys/ahs.html)
+
+  Use bin/import.py for download, import.py simply calls Downloader model and it's download method. downloader downloads all files (archives) from AHS, which listed in it's files array. It has simple logic with checking if file were already downloaded before. Also Downloader unpacs (un-archives) all downloaded files and renames them to follow common naming rules.
