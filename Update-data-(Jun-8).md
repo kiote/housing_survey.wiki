@@ -1,0 +1,45 @@
+### Update application code
+
+Go to project directory created on [installation](https://github.com/kiote/housing_survey/wiki/Installation-process) step. Let's say it's ahsdata directory (all commands runs from your host machine):
+
+    cd ahsdata
+    cd housing_survey
+    git pull
+
+### Run migrations
+
+All further commands are running under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first. After follow the same instructions as [here](https://github.com/kiote/housing_survey/wiki/import%20data#activate-python-environment) to activate Python environment.
+
+Truncate all data first
+
+    python bin/truncate_data.py
+
+Apply migrations:
+
+    python manage.py migrate
+
+### Run downloader to get 2011 year files
+
+    python bin/import.py
+
+### Run data saving from CSV to MySQL again
+
+    python bin/load_data.py
+
+This process could take some time, as it saves 2013 (again, because we've changed table structure) and 2011 years files. 
+
+### Check result
+
+Run mysql shell. For example, with 
+
+    python manage.py dbshell
+
+select database with
+
+    set housing_survey;
+
+check count for newhouse (or any other table) with
+
+    select count(*) from ahs_newhouse;
+
+Result should be the same as described here: 
