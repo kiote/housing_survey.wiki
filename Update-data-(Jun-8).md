@@ -22,6 +22,8 @@ Apply migrations:
 
     python bin/import.py
 
+This can take a while as downloaded file about 1Gb.
+
 ### Run data saving from CSV to MySQL again
 
     python bin/load_data.py
