@@ -44,4 +44,4 @@ check count for newhouse (or any other table) with
 
     select count(*) from ahs_newhouse;
 
-Result should be the same as described [here in rowcount](https://github.com/kiote/housing_survey/blob/master/docs/2013.md#newhouse) 
+Result should be the same as described [here in Row Count section](https://github.com/kiote/housing_survey/blob/master/docs/2013.md#newhouse) 
