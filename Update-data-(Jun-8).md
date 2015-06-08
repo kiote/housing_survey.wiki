@@ -30,6 +30,14 @@ This can take a while as downloaded file about 1Gb.
 
 This process could take some time, as it saves 2013 (again, because we've changed table structure) and 2011 years files. 
 
+### Select fields, what exist in both tables
+
+From MySQL console for any table add: export_year_2013 = 1 AND export_year_2011 = 1
+
+For example:
+
+    select * from ahs_newhouse where export_year_2013 = 1 AND export_year_2011 = 1 limit 1;
+
 ### Check result
 
 Run mysql shell. For example, with 
