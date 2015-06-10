@@ -55,9 +55,9 @@ There are two main classes here:
 
 # Project dataflow
 
-* Original data files downloaded from [AHS](http://www.census.gov/programs-surveys/ahs.html)
+* Download original data files from [AHS](http://www.census.gov/programs-surveys/ahs.html)
 
-    Use bin/import.py for download, import.py simply calls ```Downloader``` model and it's ```download``` method. ```Downloader``` downloads all files (archives) from AHS, which listed in it's ```files``` array. It has simple logic with checking if file were already downloaded before. Also Downloader unpacking (un-archives) all downloaded files and renames them to follow common naming rules.
+    Use bin/import.py to download CSV-files, import.py simply calls ```Downloader``` model and it's ```download``` method. ```Downloader``` downloads all files (archives) from AHS, which listed in it's ```files``` array. It has simple logic with checking if file were already downloaded before. Also Downloader unpacking (un-archives) all downloaded files and renames them to follow common naming rules.
 
     Run with 
 
@@ -66,3 +66,13 @@ There are two main classes here:
     python bin/import.py
     ```
 
+* Parse original data files and generate Django-models
+
+    Use bin/create.py to generate Django-models. This script has two arrays inside: with years (2011, 2013) and with names of all data files downloaded. It calls ```AbstractDatatype``` to parse files and save data to MySQL table. It saves column descriptions, parsed from file, to MySQL table named ```ahs_service_datatype```.
+
+    Run with 
+
+    ```(shell)
+    export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
+    python bin/create.py
+    ```
