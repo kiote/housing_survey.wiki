@@ -76,3 +76,14 @@ There are two main classes here:
     export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
     python bin/create.py
     ```
+
+* Load original data from CSV-files to MySQL database through Django models
+
+    Use bin/load_data.py to load data. This script has two arrays inside: with years (2011, 2013) and with names of all data files downloaded. It calls ```Datasaver(year, file).fill_model_by_csv_data()``` for every year and file listed in it's arrays with years and files
+
+    Run with 
+ 
+    ```(shell)
+    export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
+    python bin/load_data.py
+    ```
