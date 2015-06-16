@@ -54,11 +54,11 @@ This process could take some time, as it saves 2013 (again, because we've change
 
 ### Select fields, what exist in both tables
 
-From MySQL console for any table add: export_year_2013 = 1 AND export_year_2011 = 1
+From MySQL console for any table add: field_in_2013 = 1 AND field_in_2011 = 1
 
 For example:
 
-    select * from ahs_newhouse where export_year_2013 = 1 AND export_year_2011 = 1 limit 1;
+    select * from ahs_newhouse where field_in_2013 = 1 AND field_in_2011 = 1 limit 1;
 
 ### Check result
 
