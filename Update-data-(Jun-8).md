@@ -16,6 +16,20 @@ We have some new packages onboard, so you have to run:
 
     pip install -r requirements.txt
 
+If you have troubles with installing new requirements, try to install newest version of numpy separately with
+
+    pip install --upgrade numpy
+
+Then try to install pandas:
+
+    pip install pandas
+
+And run 
+
+    pip install -r requirements.txt
+
+again, all requirements should be satisfied.  
+
 ### Run migrations
 
 Truncate all data first
