@@ -42,16 +42,8 @@ For example:
 
 ### Check result
 
-Run mysql shell. For example, with 
+You can automatically check import result with 
 
-    python manage.py dbshell
+    python bin/check.py
 
-select database with
-
-    set housing_survey;
-
-check count for newhouse (or any other table) with
-
-    select count(*) from ahs_newhouse;
-
-Result should be the same as described [here in Row Count section](https://github.com/kiote/housing_survey/blob/master/docs/2013.md#newhouse) 
+this script is comparing row count in database and line count if file for every file. If numbers does not match, shows a warning. 
