@@ -10,6 +10,12 @@ Go to project directory created on [installation](https://github.com/kiote/housi
 
 All further commands are running under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first. After follow the same instructions as [here](https://github.com/kiote/housing_survey/wiki/import%20data#activate-python-environment) to activate Python environment.
 
+### Export Python path
+
+To be able to run bin/* scripts you should export Python path with:
+
+    export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
+
 ### Run migrations
 
 Truncate all data first
