@@ -6,6 +6,10 @@ Go to project directory created on [installation](https://github.com/kiote/housi
     cd housing_survey
     git pull
 
+### Lazy-way
+
+If you won't reproduce all manual steps of data importing from csv-files to your MySQL database, you can simply download MySQL dump from [here](https://www.dropbox.com/s/qa7tmh7zmgwd8mm/dump.sql?dl=0)
+
 ### Important note
 
 All further commands are running under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first. After follow the same instructions as [here](https://github.com/kiote/housing_survey/wiki/import%20data#activate-python-environment) to activate Python environment.
