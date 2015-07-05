@@ -10,7 +10,7 @@ Go to project directory created on [installation](https://github.com/kiote/housi
 
 If you won't reproduce all manual steps of data importing from csv-files to your MySQL database, you can simply download MySQL dump from [here](https://www.dropbox.com/s/2923219lwvllkep/dump.sql.zip?dl=0)
 
-If you decided to choose "manual" method, please be really patient, cause now full cycle of data-loading could last whole day (!)
+If you decided to choose "manual" method, please be really patient, cause now full cycle of data-loading could last a whole day (!)
 
 ### Important note
 
