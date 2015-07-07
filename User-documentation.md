@@ -14,6 +14,32 @@ mysql -uahs -p12345
 
 Among "core" ahs tables there are two system tables, stores information about ahs tables and fields. Thus, tables has "meta information" about ahs tables. First table is ```ahs_service_datatype``` with table name, field name, field type rows and second table is ```ahs_service_datatype_year```, stores connection one-to-many from every ```ahs_service_datatype``` row to year, where this field exists.
 
+#### Tables description
+
+```
+mysql> describe ahs_service_datatype;
++--------------+--------------+------+-----+---------+----------------+
+| Field        | Type         | Null | Key | Default | Extra          |
++--------------+--------------+------+-----+---------+----------------+
+| id           | int(11)      | NO   | PRI | NULL    | auto_increment |
+| table_name   | varchar(120) | NO   | MUL | NULL    |                |
+| field_name   | varchar(120) | NO   |     | NULL    |                |
+| field_type   | varchar(120) | NO   |     | NULL    |                |
+| extra_params | varchar(350) | NO   |     | NULL    |                |
++--------------+--------------+------+-----+---------+----------------+
+```
+
+```
+mysql> describe ahs_service_datatype_year;
++----------------+----------------------+------+-----+---------+----------------+
+| Field          | Type                 | Null | Key | Default | Extra          |
++----------------+----------------------+------+-----+---------+----------------+
+| id             | int(11)              | NO   | PRI | NULL    | auto_increment |
+| year           | smallint(5) unsigned | NO   |     | NULL    |                |
+| table_field_id | int(11)              | YES  | MUL | NULL    |                |
++----------------+----------------------+------+-----+---------+----------------+
+```
+
 #### Example
 
 We need to check, if field "CONTROL" exists in homimp table for both 2013 and 2011 year:
