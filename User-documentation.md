@@ -13,3 +13,24 @@ mysql -uahs -p12345
 ### System tables
 
 Among "core" ahs tables there are two system tables, stores information about ahs tables and fields. Thus, tables has "meta information" about ahs tables. First table is ```ahs_service_datatype``` with table name, field name, field type rows and second table is ```ahs_service_datatype_year```, stores connection one-to-many from every ```ahs_service_datatype``` row to year, where this field exists.
+
+#### Example
+
+We need to check, if field "CONTROL" exists in homimp table for both 2013 and 2011 year:
+
+```SQL
+select count(dt.id) from ahs_service_datatype as dt join ahs_service_datatype_year as dy on (dt.id = dy.table_field_id) where table_name = 'homimp' and field_name = 'CONTROL' and (dy.year=2013 or dy.year=2011);
+```
+
+result:
+
+```
++--------------+
+| count(dt.id) |
++--------------+
+|            2 |
++--------------+
+1 row in set (0.01 sec)
+```
+
+where "2" means we have 2 records and yes, we have "control" field in both tables.
