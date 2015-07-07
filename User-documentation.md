@@ -19,7 +19,12 @@ Among "core" ahs tables there are two system tables, stores information about ah
 We need to check, if field "CONTROL" exists in homimp table for both 2013 and 2011 year:
 
 ```SQL
-select count(dt.id) from ahs_service_datatype as dt join ahs_service_datatype_year as dy on (dt.id = dy.table_field_id) where table_name = 'homimp' and field_name = 'CONTROL' and (dy.year=2013 or dy.year=2011);
+select count(dt.id) from ahs_service_datatype as dt 
+  join ahs_service_datatype_year as dy 
+  on (dt.id = dy.table_field_id) 
+  where table_name = 'homimp' 
+    and field_name = 'CONTROL' 
+    and (dy.year=2013 or dy.year=2011);
 ```
 
 result:
