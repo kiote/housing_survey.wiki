@@ -65,3 +65,14 @@ result:
 ```
 
 where "2" means we have 2 records and yes, we have "control" field in both tables.
+
+### Tables by year
+
+| Table name/year | 2013 |  2011 | 2009 | 2007 |
+|-----------------|------|-------|------|------|
+| homimp          | +    | +     | +    | +    |
+| mortg           | +    | +     | +    | +    |
+| newhouse        | +    | +     | +    | +    |
+| omov            | +    | -     | -    | -    |
+| owner           | +    | +     | +    | +    |
+| person          | +    | +     | +    | +    |
