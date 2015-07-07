@@ -66,7 +66,7 @@ result:
 
 where "2" means we have 2 records and yes, we have "control" field in both tables.
 
-### Tables by year
+### Tables per year
 
 | Table name/year | 2013 |  2011 | 2009 | 2007 |
 |-----------------|------|-------|------|------|
