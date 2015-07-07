@@ -76,3 +76,7 @@ where "2" means we have 2 records and yes, we have "control" field in both table
 | omov            | +    | -     | -    | -    |
 | owner           | +    | +     | +    | +    |
 | person          | +    | +     | +    | +    |
+| ratiov          | +    | +     | +    | -    |
+| repwgt          | +    | +     | +    | +    |
+| rmov            | +    | +     | +    | +    |
+| topical         | +    | -     | -    | -    |
