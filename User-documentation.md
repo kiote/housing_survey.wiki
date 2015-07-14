@@ -68,15 +68,15 @@ where "2" means we have 2 records and yes, we have "control" field in both table
 
 ### Tables per year
 
-| Table name/year | 2013 |  2011 | 2009 | 2007 |
-|-----------------|------|-------|------|------|
-| homimp          | +    | +     | +    | +    |
-| mortg           | +    | +     | +    | +    |
-| newhouse        | +    | +     | +    | +    |
-| omov            | +    | -     | -    | -    |
-| owner           | +    | +     | +    | +    |
-| person          | +    | +     | +    | +    |
-| ratiov          | +    | +     | +    | -    |
-| repwgt          | +    | +     | +    | +    |
-| rmov            | +    | +     | +    | +    |
-| topical         | +    | -     | -    | -    |
+| Table name/year | 2013 |  2011 | 2009 | 2007 | 2005 | 2003 |
+|-----------------|------|-------|------|------|------|------|
+| homimp          | +    | +     | +    | +    |      | +
+| mortg           | +    | +     | +    | +    |      | +
+| newhouse        | +    | +     | +    | +    |      | +
+| omov            | +    | -     | -    | -    |      | -
+| owner           | +    | +     | +    | +    |      | +
+| person          | +    | +     | +    | +    |      | +
+| ratiov          | +    | +     | +    | -    |      | + 
+| repwgt          | +    | +     | +    | +    |      | -
+| rmov            | +    | +     | +    | +    |      | +
+| topical         | +    | -     | -    | -    |      | -
