@@ -87,3 +87,17 @@ There are two main classes here:
     export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
     python bin/load_data.py
     ```
+
+# Add new year to be processed
+
+Now we have years down to 1997. Before this year AHS has completely different file structure for data.
+
+If you need to add new year which is earlier than 1997, you need to do following:
+
+## Load VM
+
+Follow instructions under [run VM section](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm)
+
+## Add new year to YEARS array
+
+You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py)
