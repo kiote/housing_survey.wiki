@@ -101,3 +101,10 @@ Follow instructions under [run VM section](https://github.com/kiote/housing_surv
 ## Add new year to YEARS array
 
 You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py)
+
+## Download new year's AHS archives
+
+Just run 
+
+    cd /webapps/housing_survey/housing-survey
+    bin/import.py
