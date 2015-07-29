@@ -23,6 +23,11 @@ Create Project dir anywhere you prefer:
     cd ansible-django-stack
     vagrant up
 
+## Activate Python environment and add PYTHONPATH
+
+    source /webapps/housing_survey/bin/activate
+    export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
+
 ### Troubleshooting
 
 If you have this VM initialized previously, you could get this error:
