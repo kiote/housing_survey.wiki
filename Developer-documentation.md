@@ -94,17 +94,36 @@ Now we have years down to 1997. Before this year AHS has completely different fi
 
 If you need to add new year which is earlier than 1997, you need to do following:
 
-## Load VM
+## 1. Load VM
 
 Follow instructions under [run VM section](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm)
 
-## Add new year to YEARS array
+## 2. Add new year to YEARS array
 
 You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py)
 
-## Download new year's AHS archives
+## 3. Download new year's AHS archives
 
 Just run 
 
     cd /webapps/housing_survey/housing-survey
     bin/import.py
+
+## 4. Parsing and generating models
+
+To generate file with "django-like" types you should start with [determiner](https://github.com/kiote/housing_survey/blob/master/datatype/determiner/models.py#L9) models. Now this models are coupled with multiple-files structure, which AHS has at 1997 and further.
+
+## 5. Creating django app
+
+Now application has separate app for every AHS table. If you want to add new table to be processed, you need to 
+
+    python manage.py startapp new_table_name
+
+Also you need to activate this table in housing_survey/settings.py
+
+## 6. Running migrations
+
+Now you should have generated on step 4 file with django-datatypes ready to be placed to your new model, generated on step 5. Just copy all fields from *.gen file to new model file and run migrations with:
+
+    python manage.py makemigrations
+    python manage.py migrate
