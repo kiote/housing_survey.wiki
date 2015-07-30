@@ -129,3 +129,7 @@ Now you should have generated on step 4 file with django-datatypes ready to be p
 
     python manage.py makemigrations
     python manage.py migrate
+
+## 7. Load data from CSV to MySQL
+
+## 8. Check result
