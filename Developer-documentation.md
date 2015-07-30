@@ -113,6 +113,8 @@ Just run
 
 To generate file with "django-like" types you should start with [determiner](https://github.com/kiote/housing_survey/blob/master/datatype/determiner/models.py#L9) models. Now this models are coupled with multiple-files structure, which AHS has at 1997 and further.
 
+If you want to process more ancient years, you should change this model.
+
 ## 5. Creating django app
 
 Now application has separate app for every AHS table. If you want to add new table to be processed, you need to 
