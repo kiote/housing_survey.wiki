@@ -132,4 +132,16 @@ Now you should have generated on step 4 file with django-datatypes ready to be p
 
 ## 7. Load data from CSV to MySQL
 
+To load data for years < 1997 you need to change [saver model](https://github.com/kiote/housing_survey/blob/master/datatype/saver/models.py), which for now also working with multiple-files structure.
+
+My suggestion is you probably should change only [this array](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py#L3) and paste there your single file.
+
+After your changes run data loader itself:
+
+    bin/load_data.py
+
 ## 8. Check result
+
+Check result with 
+
+    bin/check.py
