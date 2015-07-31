@@ -5,6 +5,7 @@ All commands are running under vagrant shell, so you need to ```vagrant ssh``` f
     cd /webapps/housing_survey
     source bin/activate
     cd housing-survey
+    export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
 
 
 ## Download csv files
