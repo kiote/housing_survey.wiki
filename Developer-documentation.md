@@ -1,4 +1,4 @@
-Here you can find most information you need to continue developing this project
+Here you can find most information you need to continue development of this project.
 
 # Common information
 
