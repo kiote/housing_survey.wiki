@@ -35,4 +35,4 @@ You can follow development progress by reading [this files](https://github.com/k
 
 You can download AHS-data saved to MySQL tables [here](https://www.dropbox.com/s/2923219lwvllkep/dump.sql.zip?dl=0)
 
-This archive contains data for 1997-2013 years for National surveys. You can load this data to MySQL.
+This archive contains data for 1997-2013 years for National surveys. You can load this data to MySQL. Read [User Documentation]() for more information.
