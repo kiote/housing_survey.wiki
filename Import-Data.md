@@ -20,13 +20,13 @@ All commands are running under vagrant shell, so you need to ```vagrant ssh``` f
 
     Use bin/create.py to generate Django-models. This script has two arrays inside: with years (2011, 2013) and with names of all data files downloaded. It calls ```AbstractDatatype``` to parse files and save data to MySQL table. It saves column descriptions, parsed from file, to MySQL table named ```ahs_service_datatype```.
 
-    bin/create.py
+        bin/create.py
     
 * Load original data from CSV-files to MySQL database through Django models
 
     Use bin/load_data.py to load data. This script has two arrays inside: with years (2011, 2013) and with names of all data files downloaded. It calls ```Datasaver(year, file).fill_model_by_csv_data()``` for every year and file listed in it's arrays with years and files
 
-    bin/load_data.py
+        bin/load_data.py
     
 Both download and save processes could be pretty long, but as a result you should get populated with data MySQL database
 
