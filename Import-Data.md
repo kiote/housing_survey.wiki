@@ -8,7 +8,7 @@ All commands are running under vagrant shell, so you need to ```vagrant ssh``` f
     export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
 
 
-# Populating dataflow
+# Populating with data
 
 * Download original data files from [AHS](http://www.census.gov/programs-surveys/ahs.html)
 
