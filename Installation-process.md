@@ -30,6 +30,8 @@ Create Project dir anywhere you prefer:
 
 ### Troubleshooting
 
+#### Previous version of VM exists
+
 If you have this VM initialized previously, you could get this error:
 
     Stderr: VBoxManage: error: Could not rename the directory '/Users/{your_user_name}/VirtualBox VMs/ansible-django-stack_default_1431593470357_41449' to '/Users/{your_user_name}/VirtualBox VMs/HousingSurvey' to save the settings file (VERR_ALREADY_EXISTS) 
@@ -41,6 +43,12 @@ Then you simply should remove previous folder with:
 And run
 
     vagrant up
+
+#### Stuck on [db | launch mysql_secure_installation] step
+
+Just stop process with Ctrl+C and run it again with
+
+    vagrant provision
 
 again
 
