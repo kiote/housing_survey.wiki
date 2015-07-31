@@ -1,3 +1,5 @@
+In case you don't want to use current dump and want to obtain your own dump, created with project's code, you need to follow steps below.
+
 All commands are running under vagrant shell, so you need to ```vagrant ssh``` from ansible-django-stack dir first.
 
 ## Activate Python environment
