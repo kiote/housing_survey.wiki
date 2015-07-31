@@ -15,9 +15,9 @@ Current project use National data to populating database. All data files downloa
 To get the difference between National and Metropolitan data read [metodology](http://www.census.gov/programs-surveys/ahs/about/methodology.html), or this short quote:
 > The national cases were used for regional- and national-level estimates, while the metropolitan cases were used for specific-area estimates.
 
-## Codebook
+## A Codebook
 
-Since AHS has a lot of data, you can find it's description in [Codebook](http://www.census.gov/content/dam/Census/programs-surveys/ahs/tech-documentation/AHS%20Codebook%201997%20and%20later.pdf)
+Since AHS has a lot of data, you can find it's description in [The Codebook](http://www.census.gov/content/dam/Census/programs-surveys/ahs/tech-documentation/AHS%20Codebook%201997%20and%20later.pdf)
 
 This codebook describes tables, tables relationships and each table field from 1997 and later.
 
