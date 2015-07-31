@@ -12,13 +12,12 @@ All commands are running under vagrant shell, so you need to ```vagrant ssh``` f
 
 Since github can't store big files, you should run downloader:
  
- ```
- python manage.py shell < bin/import.py
- ```
+    bin/import.py
+
 
 ## Save csv to MySQL
 
-    python manage.py shell < bin/load_data.py
+    bin/load_data.py
 
 Both download and save processes could be pretty long, but as a result you should get ready-to-work-with MySQL database
 
