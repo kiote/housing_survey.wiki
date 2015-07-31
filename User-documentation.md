@@ -1,14 +1,19 @@
+## Load dump
+
+You should un-zip the archive you've downloaded. Then you should load mysql dump file to your mysql database with:
+
+    mysql -uahs -p < dump.sql
+
+The password is 12345
+
+Now you can run mysql queries on housing_survey database:
+
+    mysql -uahs -p --databases housing_survey
+    > select count(*) from ahs_newhouse;
+
 ## Tables description
 
 for more detailed information see [2013](https://github.com/kiote/housing_survey/blob/master/docs/2013.md)
-
-## [Installation process](https://github.com/kiote/housing_survey/wiki/Installation-process)
-
-## Run MySQL inside of VM
-
-```
-mysql -uahs -p12345
-```
 
 ### System tables
 
