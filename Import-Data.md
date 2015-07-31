@@ -14,7 +14,7 @@ All commands are running under vagrant shell, so you need to ```vagrant ssh``` f
 
     Use bin/import.py to download CSV-files, import.py simply calls ```Downloader``` model and it's ```download``` method. ```Downloader``` downloads all files (archives) from AHS, which listed in it's ```files``` array. It has simple logic with checking if file were already downloaded before. Also Downloader unpacking (un-archives) all downloaded files and renames them to follow common naming rules.
 
-    bin/import.py
+        bin/import.py
 
 * Parse original data files and generate Django-models
 
