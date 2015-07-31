@@ -25,6 +25,8 @@ Create Project dir anywhere you prefer:
 
 ## Activate Python environment and add PYTHONPATH
 
+To be able to run Python command inside of VM you should activate environment and set PYTHONPATH with:
+
     source /webapps/housing_survey/bin/activate
     export PYTHONPATH="/webapps/housing_survey/:$PYTHONPATH"
 
