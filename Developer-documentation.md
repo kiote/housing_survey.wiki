@@ -10,3 +10,4 @@ Topics:
 
 * [Installation](https://github.com/kiote/housing_survey/wiki/Installation-process)
 * [Project's structure](https://github.com/kiote/housing_survey/wiki/Developer:-project's-structure)
+* [How to add new year](https://github.com/kiote/housing_survey/wiki/Developer:-how-to-add-new-year)
