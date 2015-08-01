@@ -6,52 +6,10 @@ This project has VM in purpose to be run easily in any environment. You can find
 
 This project has structure of usual Django app. Django 1.7 and Python 2.7 used. Django admin interface can be used to check import results. Django migrations widely used to change database structure (as it's impossible to have perfect one with one try).
 
-# [Installation](https://github.com/kiote/housing_survey/wiki/Installation-process)
+Topics:
 
-# Project Structure
+* [Installation](https://github.com/kiote/housing_survey/wiki/Installation-process)
 
-This project has default django-project structure, with several extra folders (see below).
-
-### Data Files (/data)
-
-There are several files, which helps this app to work:
-
-#### File with columns and datatypes (/data/columns)
-
-This file describes all columns and corresponding datatypes for those columns to generate Newhouse model.
-
-```
-data/columns/generated/newhouse.gen
-```
-
-generated data fields with python-like syntax.
-This generated data then being copied and pasted to Newhouse model.
-
-#### Initial data files (/data/initial)
-
-Contains seed data for django-app, which creates admin user.
-Default login to admin interface is ```admin``` with password ```pass```
-
-#### Non-git files (/data/non-git)
-
-Original data files, see [Import data](https://github.com/kiote/housing_survey/wiki/Import-Data#download-csv-files) section
-
-#### Sample files (/data/sample)
-
-```
-data/sample/puf2013/newhouse.csv
-```
-
-contains small part of original AHS data, for unit-tests.
-
-### Datatype files (/datatype)
-
-This directory contains data-saving logic for each model. 
-There are two main classes here:
-
-1) AbstractDatatype, who reads csv files and setting type of column, depending of data inside of this column;
-
-2) DataSaver, who reads csv files and save it to model's fields.
 
 
 # Add new year to be processed
