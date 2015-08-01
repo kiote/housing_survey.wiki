@@ -75,7 +75,7 @@ To download archives, run
 
 Troubleshooting: In case on this step you have "file not found error". 
 
-    Sometimes a name of ahs-data archive follows different patterns, so you could probably need to add new year to a list of exclusions here: https://github.com/kiote/housing_survey/blob/master/downloader/remote.py
+Sometimes a name of ahs-data archive follows different patterns, so you could probably need to add new year to a list of exclusions here: https://github.com/kiote/housing_survey/blob/master/downloader/remote.py
 
 ## 4. Parse and generate data-fields
 
