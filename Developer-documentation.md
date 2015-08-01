@@ -73,6 +73,10 @@ To download archives, run
     cd /webapps/housing_survey/housing-survey
     bin/import.py
 
+Troubleshooting: In case on this step you have "file not found error". 
+
+    Sometimes a name of ahs-data archive follows different patterns, so you could probably need to add new year to a list of exclusions here: https://github.com/kiote/housing_survey/blob/master/downloader/remote.py
+
 ## 4. Parse and generate data-fields
 
 From year to year list of the fields for every table slightly changes. Also type of particular field could change. So you need to run field-datatype generation script for year you just added.
