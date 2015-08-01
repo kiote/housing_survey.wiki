@@ -73,7 +73,7 @@ To download archives, run
     cd /webapps/housing_survey/housing-survey
     bin/import.py
 
-## 4. Parsing and generating data-fields
+## 4. Parse and generate data-fields
 
 From year to year list of the fields for every table slightly changes. Also type of particular field could change. So you need to run field-datatype generation script for year you just added.
 
@@ -85,7 +85,7 @@ To not re-generate datatypes for all years, you should leave only one (new one) 
 
 As a result of step 4 you will get some files changed under ```data/columns/generated/``` directory. You should copy content of each file to it's corresponding model (e.g. content from file named ```homim.gen``` should be placed to model named ```homimp/models.py```.
 
-## 6. Running migrations
+## 6. Run migrations
 
 Now your models could be slightly changed, so you need to run migrations with:
 
