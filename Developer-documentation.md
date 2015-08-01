@@ -56,53 +56,47 @@ There are two main classes here:
 
 # Add new year to be processed
 
-Now we have years down to 1997. Before this year AHS has completely different file structure for data.
-
-If you need to add new year which is earlier than 1997, you need to do following:
+The last year in current stage is 2013, if you need to add more recent year, follow this steps:
 
 ## 1. Load VM
 
-Follow instructions under [run VM section](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm)
+Follow instructions under [run VM section](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm), also you need to [activate Python environment](https://github.com/kiote/housing_survey/wiki/Installation-process#activate-python-environment-and-add-pythonpath)
 
 ## 2. Add new year to YEARS array
 
-You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py)
+You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py#L6)
 
 ## 3. Download new year's AHS archives
 
-Just run 
+To download archives, run
 
     cd /webapps/housing_survey/housing-survey
     bin/import.py
 
-## 4. Parsing and generating models
+## 4. Parsing and generating data-fields
 
-To generate file with "django-like" types you should start with [determiner](https://github.com/kiote/housing_survey/blob/master/datatype/determiner/models.py#L9) models. Now this models are coupled with multiple-files structure, which AHS has at 1997 and further.
+From year to year list of the fields for every table slightly changes. Also type of particular field could change. So you need to run field-datatype generation script for year you just added.
 
-If you want to process more ancient years, you should change this model.
+To not re-generate datatypes for all years, you should leave only one (new one) year in YEARS array. You can skip this step, but then whole process will be much longer.
 
-## 5. Creating django app
+    bin/create.py
 
-Now application has separate app for every AHS table. If you want to add new table to be processed, you need to 
+## 5. Copy changed fields from *.gen files to models
 
-    python manage.py startapp new_table_name
-
-Also you need to activate this table in housing_survey/settings.py
+As a result of step 4 you will get some files changed under ```data/columns/generated/``` directory. You should copy content of each file to it's corresponding model (e.g. content from file named ```homim.gen``` should be placed to model named ```homimp/models.py```.
 
 ## 6. Running migrations
 
-Now you should have generated on step 4 file with django-datatypes ready to be placed to your new model, generated on step 5. Just copy all fields from *.gen file to new model file and run migrations with:
+Now your models could be slightly changed, so you need to run migrations with:
 
     python manage.py makemigrations
     python manage.py migrate
 
+Word of warning: sometimes migrations turn to infinity time on database with data, so you can try to run migrations on empty database. After this you should populate your database with data from the very beginning: https://github.com/kiote/housing_survey/wiki/Import-Data
+
 ## 7. Load data from CSV to MySQL
 
-To load data for years < 1997 you need to change [saver model](https://github.com/kiote/housing_survey/blob/master/datatype/saver/models.py), which for now also working with multiple-files structure.
-
-My suggestion is you probably should change only [this array](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py#L3) and paste there your single file.
-
-After your changes run data loader itself:
+When all migrations are implemented run data loader itself:
 
     bin/load_data.py
 
