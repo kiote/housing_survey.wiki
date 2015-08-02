@@ -52,7 +52,6 @@ Just stop process with Ctrl+C and run it again with
 
     vagrant provision
 
-again
 
 ## Populate database with data
 
