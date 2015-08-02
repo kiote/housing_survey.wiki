@@ -17,7 +17,7 @@ To download new year's archive, run
     cd /webapps/housing_survey/housing-survey
     bin/import.py
 
-This script will download new year's zip file to ```data/non-git/puf{year}``` directory and unpack it under ``data/non-git/puf{year}/csv_files``` directory.
+This script will download new year's zip file to ```data/non-git/puf{year}``` directory and unpack it under ```data/non-git/puf{year}/csv_files``` directory.
 
 Troubleshooting: In case on this step you have "file not found error". 
 
