@@ -2,7 +2,7 @@ The last year in current stage is 2013, if you need to add more recent year, fol
 
 ## 1. Load VM
 
-Follow instructions under [run VM section](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm), also you need to [activate Python environment](https://github.com/kiote/housing_survey/wiki/Installation-process#activate-python-environment-and-add-pythonpath)
+Follow instructions under [VM shell](https://github.com/kiote/housing_survey/wiki/Installation-process#run-vm), also you need to [activate Python environment](https://github.com/kiote/housing_survey/wiki/Installation-process#activate-python-environment-and-add-pythonpath)
 
 ## 2. Add new year to YEARS array
 
