@@ -8,6 +8,8 @@ Follow instructions under [VM shell](https://github.com/kiote/housing_survey/wik
 
 You can find this array [here](https://github.com/kiote/housing_survey/blob/master/bin/initializers/data.py#L6)
 
+Year array contains all years to be processed.
+
 ## 3. Download new year's AHS archives
 
 To download archives, run
